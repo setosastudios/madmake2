@@ -1,0 +1,19 @@
+{
+  "name": "madmake2-war-rig-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "postprocessing": "^6.36.6",
+    "three": "^0.173.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.1"
+  }
+}
